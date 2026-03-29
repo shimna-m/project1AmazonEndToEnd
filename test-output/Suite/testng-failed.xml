@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="browsers" value="chrome"/>
+    <classes>
+      <class name="package1.AmazonProject.TC_4SearchingAndAddToCartWithoutLogin">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="searchingTheProduct_Cart"/>
+          <include name="launchBrowser"/>
+        </methods>
+      </class> <!-- package1.AmazonProject.TC_4SearchingAndAddToCartWithoutLogin -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
